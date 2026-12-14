@@ -1,4 +1,2 @@
-ENTRY = "I missed the deadline because I spent Tuesday rehearsing this excuse, and honestly, it still needs work."
+ENTRY = "Sorry I'm late - I left on time, but my couch filed a custody claim and I had to negotiate."
 print(ENTRY)
-
-
